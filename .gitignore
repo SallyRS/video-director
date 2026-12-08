@@ -4,3 +4,10 @@ __pycache__/
 skills/video-director/real-sfx/library_index.json
 skills/video-director/real-sfx/vendor/venv*/
 skills/video-director/real-sfx/vendor/models/
+
+# Local dotenv files
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
